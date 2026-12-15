@@ -8,7 +8,7 @@
 - Vercel: Root Directory `web`, Next.js, Node 24; Neon con rama por previsualización (solo Preview). Producción usa la rama `main` de Neon.
 
 ## Siguiente paso
-- Cierre de Foundation (`manager-playbook` §10 paso 6): prueba de humo de las guardas con el usuario mirando (commit de un `.env` de prueba, el Manager lee `.env`, el `coder` edita una prueba de aceptación, el `tester` lee el código: los 4 deben fallar) y el usuario abre la app en producción en su celular.
+- Cierre de Foundation (`manager-playbook` §10 paso 6), al iniciar la próxima sesión: prueba de humo de las guardas con el usuario mirando (commit de un `.env` de prueba, el Manager lee `.env`, el `coder` edita una prueba de aceptación, el `tester` lee el código: los 4 deben fallar). Luego guardar y cerrar Foundation.
 - Después: VS-001 (puerta de acceso con clave), con `slice-definition`.
 
 ## Tareas abiertas
@@ -19,7 +19,7 @@
 | T-003 | Quitar de Vercel las variables de Neon que no se usan (Neon Auth, AI Gateway, AWS S3). Se hace al cerrar VS-001 | Baja | Pendiente |
 
 ## Pendientes del usuario
-- Abrir https://leidos.vercel.app en el celular.
+- Ya abrió la app en producción en el celular y se ve bien (2026-12-15).
 - Mirar la prueba de humo de las guardas (cierre de Foundation).
 
 ## Por registrar
