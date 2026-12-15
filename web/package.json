@@ -12,7 +12,8 @@
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "ci-status": "node scripts/ci-status.mjs"
+    "ci-status": "node scripts/ci-status.mjs",
+    "smoke": "node scripts/smoke.mjs"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
