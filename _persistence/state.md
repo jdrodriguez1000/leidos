@@ -1,23 +1,26 @@
 # Estado del proyecto
 
-> ¿Dónde quedamos y qué sigue? Se **reescribe** completo al guardar (`AGENTS.md` §8). Máximo 60 líneas. Último ID de tarea: T-000.
+> ¿Dónde quedamos y qué sigue? Se **reescribe** completo al guardar (`AGENTS.md` §8). Máximo 60 líneas. Último ID de tarea: T-003.
 
 ## Ahora
-- Phase: Foundation, paso 5: walking skeleton (VS-000) en la rama `feature/VS-000-walking-skeleton`. Plan aprobado el 2026-12-15 (`_project/walking-skeleton.md`), con D-011 (ESLint).
-- Increment 1 terminado el 2026-12-15: página con la marca, CI y `npm run ci-status`. CI de la rama en verde (corrida 49654326796). TypeScript fijado en 5.9.
-- La CI falló una vez: `LayoutProps` no existe en una copia limpia; se arregló con `next typegen` antes de `tsc`.
+- Phase: Foundation, paso 6 (cierre). La walking skeleton (VS-000) está en producción desde el 2026-12-15: https://leidos.vercel.app, versión `0.001.000`, etiqueta `v0.001.000`, PR #1 fusionado.
+- Prueba de humo en producción: OK. CI de `main` en verde (`npm run ci-status` = 0). `foundation-check`: OK.
+- Vercel: Root Directory `web`, Next.js, Node 24; Neon con rama por previsualización (solo Preview). Producción usa la rama `main` de Neon.
 
 ## Siguiente paso
-- Increment 2 (tasks 4 a 9): `tester` (checks.spec.ts y smoke.spec.ts) → commit del rojo → `coder` cuando exista `web/.env.local`.
-- Luego: revisión por riesgo (`delivery-risk`: datos, `.github`, `package.json` → Alto), aceptación del usuario en la previsualización, versión `0.001.000` y `CHANGELOG.md` en el PR.
+- Cierre de Foundation (`manager-playbook` §10 paso 6): prueba de humo de las guardas con el usuario mirando (commit de un `.env` de prueba, el Manager lee `.env`, el `coder` edita una prueba de aceptación, el `tester` lee el código: los 4 deben fallar) y el usuario abre la app en producción en su celular.
+- Después: VS-001 (puerta de acceso con clave), con `slice-definition`.
 
 ## Tareas abiertas
 | ID | Tarea | Prioridad | Estado |
 |---|---|---|---|
+| T-001 | Cerrar la API de datos de prueba (`/api/checks`) detrás de la puerta de acceso o quitarla. Se hace en VS-001 | Media | Pendiente |
+| T-002 | Agregar cabeceras de seguridad (`frame-ancestors`, `Referrer-Policy`, `X-Content-Type-Options`). Se hace en VS-001 | Baja | Pendiente |
+| T-003 | Quitar de Vercel las variables de Neon que no se usan (Neon Auth, AI Gateway, AWS S3). Se hace al cerrar VS-001 | Baja | Pendiente |
 
 ## Pendientes del usuario
-- Crear el proyecto en Vercel (Root Directory `web`; el primer intento sobre `main` falla y es lo esperado), agregar Neon (Free, us-east, los 3 entornos, rama por previsualización) y crear la rama `dev` de Neon. Pasos dados en la sesión del 2026-12-15.
-- Escribir `DATABASE_URL` de la rama `dev` en `web/.env.local` (el Manager no lo lee ni lo pide, R-001). Hace falta antes del `coder` del increment 2.
+- Abrir https://leidos.vercel.app en el celular.
+- Mirar la prueba de humo de las guardas (cierre de Foundation).
 
 ## Por registrar
 - Nada.
