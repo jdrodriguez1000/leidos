@@ -13,7 +13,7 @@ hooks:
     - matcher: "Read|Grep|Glob|Write|Edit|NotebookEdit|Bash|PowerShell"
       hooks:
         - type: command
-          command: node "$CLAUDE_PROJECT_DIR/.claude/hooks/guard-zone.mjs" --only-write "COMPLETAR AL DECIDIR: carpeta de pruebas de aceptación" --no-read "COMPLETAR AL DECIDIR: carpeta del código de la app"
+          command: node "$CLAUDE_PROJECT_DIR/.claude/hooks/guard-zone.mjs" --only-write "web/tests/acceptance" --no-read "web/src"
   Stop:
     - hooks:
         - type: command

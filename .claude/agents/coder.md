@@ -12,7 +12,7 @@ hooks:
     - matcher: "Write|Edit|NotebookEdit|Bash|PowerShell"
       hooks:
         - type: command
-          command: node "$CLAUDE_PROJECT_DIR/.claude/hooks/guard-zone.mjs" --no-write "COMPLETAR AL DECIDIR: carpeta de pruebas de aceptación"
+          command: node "$CLAUDE_PROJECT_DIR/.claude/hooks/guard-zone.mjs" --no-write "web/tests/acceptance"
   Stop:
     - hooks:
         - type: command
