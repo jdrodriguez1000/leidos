@@ -1,0 +1,42 @@
+name: CI
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Base de la CI: efímera y sin datos reales, por eso la dirección no es secreta.
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/leidos
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: leidos
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run lint && npm run typecheck
+      - run: npx vitest run --reporter=dot
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --reporter=line

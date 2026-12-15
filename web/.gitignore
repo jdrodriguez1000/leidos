@@ -1,0 +1,15 @@
+/node_modules
+/.next/
+/out/
+/test-results/
+/playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+
+# secretos locales; .env.example sí se guarda
+.env*
+!.env.example
+.vercel
+
+# lo genera `next dev`; las reglas del proyecto viven en el AGENTS.md de la raíz
+/AGENTS.md

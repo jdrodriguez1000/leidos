@@ -1,6 +1,6 @@
 # Decisiones vigentes
 
-> ¿Qué se decidió y por qué? **Solo las vigentes:** una decisión reemplazada se borra y el commit lo dice (`D-012 — reemplazada por D-040`). Máximo 150 líneas. Último ID usado: D-010.
+> ¿Qué se decidió y por qué? **Solo las vigentes:** una decisión reemplazada se borra y el commit lo dice (`D-012 — reemplazada por D-040`). Máximo 150 líneas. Último ID usado: D-011.
 
 Formato (3 líneas):
 ```
@@ -50,3 +50,7 @@ Descartado: plan pago de Neon con más historia (costo sin necesidad); copia pro
 ### D-010 — 2026-12-15 — Errores en producción: mensaje en pantalla, correos de Vercel y de la CI, y registros de Vercel
 Por qué: un solo usuario que ve el error al usarla; Lite.
 Descartado: servicios de monitoreo como Sentry (otra cuenta y configuración sin necesidad).
+
+### D-011 — 2026-12-15 — Revisor de código: ESLint con `eslint-config-next`
+Por qué: Next.js 16 quitó `next lint` y pide elegir uno; ESLint con la configuración oficial de Next.js es la opción que su documentación muestra primero y la que el dueño aprobó.
+Descartado: Biome (más rápido, pero sin las reglas propias de Next.js); ninguno (`npm run lint` está en los comandos y en la CI).

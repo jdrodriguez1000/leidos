@@ -3,7 +3,7 @@
 > Aterriza `engineering.md` en este proyecto; si chocan, manda este archivo. **Único lugar** del stack, las carpetas y los comandos: los demás archivos lo citan, no lo copian (salvo las carpetas que reciben las guardas de `.claude/agents/`, porque un hook no lee otro archivo). Cada pieza se llena en `architecture-definition` o cuando se decide, con su `D-XXX`; hasta entonces queda `COMPLETAR AL DECIDIR`. Máximo 45 líneas.
 
 ## Stack
-- Node.js 24 LTS · Next.js 16.5 (App Router, React 19.3) · TypeScript 5.x (la versión exacta se fija en la walking skeleton). Todo en `web/`. (D-003)
+- Node.js 24 LTS · Next.js 16.5 (App Router, React 19.3) · TypeScript 5.9 (la que instala Next.js 16.5, comprobada en la walking skeleton). Todo en `web/`. (D-003)
 - PostgreSQL en Neon Free, creado desde la integración de Vercel · Drizzle ORM 0.45 + drizzle-kit 0.31 · `pg` 8.23. (D-004)
 - Publicación en Vercel Hobby (Root Directory `web`). Repositorio público `jdrodriguez1000/leidos`. Estilos: CSS propio con los tokens de `_project/design-system.md`, sin librería. (D-003, D-007, D-008)
 - Pruebas: Vitest 5.1 + PGlite 0.6 (unitarias e integración) · Playwright 1.66, Chromium con vista de celular (aceptación y punta a punta) · CI en GitHub Actions con PostgreSQL 17 · herramientas en el equipo: `gh` y `gitleaks`. (D-006)
