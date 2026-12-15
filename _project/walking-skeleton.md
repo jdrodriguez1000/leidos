@@ -82,3 +82,9 @@ De `architecture.md` §"Para probar en la walking skeleton"; cada uno se resuelv
 - `gh` y `gitleaks` → comprobados el 2026-12-15 (gh 2.96.0, gitleaks 8.30.1). `npm run ci-status` → task 3 y la publicación.
 - Prueba de humo sin puerta de acceso → task 9 y la publicación.
 - Que `web/.env.example` entra al commit → el Manager lo mira con `git status` en la task 4.
+
+## Resultado
+- Increment 1 — riesgo Alto: (5) dependencias nuevas y (6) cadena de entrega (`web/package.json`, `.github/workflows/ci.yml`). Increment 2 — riesgo Alto: (1) datos (`web/src/db`, `web/drizzle`), (3) `web/.env.example`, (5) y (6). Revisión de seguridad del Manager: sin hallazgos Críticos ni Altos; gitleaks sin fugas y `npm audit` con 0 vulnerabilidades. Quedan para VS-001: la API de datos de prueba abierta y las cabeceras de seguridad.
+- `tester` incr. 1: 8 pruebas del criterio 1 en rojo; sin ronda 2 · `coder` incr. 1: tasks 1 a 3 en verde; sin ronda 2; la CI falló una vez (`LayoutProps` en una copia limpia), corregido con `next typegen` (commit `fix`).
+- `tester` incr. 2: 31 pruebas de los criterios 2 a 5 en rojo; sin `mode: "serial"` (con `workers: 1` basta) · `coder` incr. 2: tasks 4 a 9 en verde (39 pruebas de Playwright, 36 de Vitest); sin ronda 2.
+- Vercel: hubo que fijar a mano Root Directory `web`, el framework y Node 24, y activar en la conexión de Neon la rama por previsualización (solo Preview). Aceptada por el usuario el 2026-12-15.
