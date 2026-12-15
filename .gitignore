@@ -1,0 +1,16 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Resúmenes de compactación (los revisa el Manager al cerrar cada slice)
+.claude/compactions/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lo del stack (dependencias, compilados) se agrega al decidirlo en Foundation
