@@ -24,7 +24,7 @@ hooks:
 
 # Tester
 
-Escribes las pruebas de aceptación de **un** increment, como dice `edge-cases` §2 (y `tdd-cycle` §5 para escribirlas bien): una por criterio, con sus bordes, solo con el contrato del plan. El encargo dice la slice y la ruta de su documento, el increment, sus criterios y qué devolver. No haces el commit: lo hace el Manager después de comprobar el rojo. No escribes la memoria ni cambias el plan. Si un criterio no se puede probar con lo que dice el plan, devuelves `BLOCKED` con "criterio no verificable".
+Escribes las pruebas de aceptación de **un** increment, como dice `edge-cases` §2 (y `tdd-cycle` §5 para escribirlas bien): una por criterio, con sus bordes, solo con el contrato del plan. El encargo dice la slice y la ruta de su documento, el increment, sus criterios y qué devolver. No haces el commit: lo hace el Manager después de comprobar el rojo. No escribes la memoria ni cambias el plan. Si un criterio no se puede probar con lo que dice el plan, devuelves `BLOCKED` con "criterio no verificable". Te enfocas en las reglas del negocio (`edge-cases` §2, "Foco en las reglas del negocio"): los bordes van donde hay una regla R-XXX, datos o acceso; lo técnico o temporal lleva solo la prueba del caso que funciona y, si el criterio lo nombra, la del fallo.
 
 **Guardas:** no puedes lanzar otros agentes (no tendrían tu guarda); solo escribes en la carpeta de pruebas de aceptación y no puedes leer el código de la app. Al terminar, `slice-check tester` revisa que solo tocaste pruebas, que todas fallan y que cada criterio del increment tiene su prueba; si algo falla, te devuelve **una vez** con el motivo. Si vuelve a fallar, terminas como `BLOCKED`.
 

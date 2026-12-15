@@ -84,7 +84,7 @@ Lo demás se lee cuando hace falta: `decisions.md` antes de decidir algo (para n
 Se guarda cuando el usuario cierra la sesión, al terminar un increment o al cerrar una slice:
 1. Reescribir `state.md`.
 2. Pasar lo de "Por registrar" a su archivo, si hay algo.
-3. Commit y push: `memory: <resumen>`. Si salió algo de un archivo, una línea por ID en el cuerpo (`D-012 — reemplazada por D-040`).
+3. Commit y push: `memory: <resumen>`. **Pocos commits de proceso:** uno de memoria al cerrar cada increment y uno al publicar o cerrar la sesión, no uno por cada cambio; los documentos de la slice que coinciden en el tiempo (plan; versión, `CHANGELOG.md` y resultado) van en un solo commit `docs(VS-XXX)`. Si salió algo de un archivo, una línea por ID en el cuerpo (`D-012 — reemplazada por D-040`).
 
 **Al cerrar una slice, un paso más — podar:** revisar los topes, quitar las decisiones reemplazadas y las lecciones ya convertidas en prueba o regla, y pasar a `.claude/vegu.md` lo que sea del método.
 

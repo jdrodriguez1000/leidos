@@ -18,6 +18,7 @@ description: Catálogo de casos borde (valores límite, clases de equivalencia, 
 - Escribe una prueba por criterio del increment (con sus bordes), **solo con el contrato del plan**: rutas, nombres, identificadores y textos exactos. No lee el código ni supone detalles internos.
 - Las escribe como dice `tdd-cycle` §5, en su carpeta (`engineering-project.md`).
 - No agrega comportamientos que ningún criterio pide: un borde que falta en los criterios va a su reporte como propuesta.
+- **Foco en las reglas del negocio.** Los bordes de §3 a §7 se escriben solo para los criterios que aplican una regla del negocio (`_persistence/rules.md`, R-XXX) o que protegen datos o acceso. Un criterio técnico, temporal o de infraestructura (rutas de prueba, scripts, configuración, una pantalla sin reglas) lleva solo lo mínimo: una prueba del caso que funciona y, si el criterio nombra un fallo, una del fallo. Ante la duda, menos pruebas: lo que falte va al reporte como borde propuesto.
 - Corre sus pruebas y anota **por qué falla cada una**. Si una falla solo porque la ruta o la pantalla aún no existen, lo dice: el `coder` confirma el motivo con su esqueleto.
 
 ## 3. Valores y cantidades
