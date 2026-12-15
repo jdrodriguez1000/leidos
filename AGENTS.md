@@ -6,7 +6,7 @@
 ## 1. El proyecto
 
 - **Producto:** Leídos, una app personal para anotar los libros que el dueño termina y ver la lista de lo leído (detalle en `_project/product.md`).
-- **Producción:** COMPLETAR en Foundation (dirección pública, al publicar la walking skeleton).
+- **Producción:** https://leidos.vercel.app (publicada el 2026-12-15, v0.001.000).
 - **Idioma:** español de Colombia en todo mensaje al usuario, también después del reporte de un agente escrito en otro idioma. Fechas absolutas (AAAA-MM-DD).
 - **Formatos del producto:** zona horaria America/Bogota. No muestra fechas ni maneja moneda.
 

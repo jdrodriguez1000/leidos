@@ -28,7 +28,7 @@ Los de pruebas muestran solo los fallos y el resumen: la salida larga llena el c
 | Seguridad: secretos en el historial (siempre enmascarado) y dependencias | `gitleaks git --redact --no-banner && cd web && npm audit --omit=dev` |
 | Mutación (solo Full) | no aplica |
 | Estado de la CI en `main` (falla si no está en verde) | `cd web && npm run ci-status` |
-| Prueba de humo en producción (guarda y lee un dato) | `cd web && npm run smoke -- <dirección de producción>` |
+| Prueba de humo en producción (guarda y lee un dato) | `cd web && npm run smoke -- https://leidos.vercel.app` |
 
 ## Equivalencias
 - "PR a `main`": en `github.com/jdrodriguez1000/leidos`; se abre con `gh pr create --base main` y se fusiona con `gh pr merge --merge --delete-branch`, solo con la aceptación del usuario y la CI en verde.
