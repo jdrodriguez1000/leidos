@@ -1,0 +1,71 @@
+/* Tokens de _project/design-system.md; la app sigue el modo claro u oscuro del celular. */
+:root {
+  --background: #faf6ef;
+  --surface: #ffffff;
+  --foreground: #2b2622;
+  --muted-foreground: #6b6259;
+  --primary: #b3480f;
+  --primary-foreground: #ffffff;
+  --border: #8c8178;
+  --destructive: #b42318;
+  --focus-ring: #b3480f;
+
+  --font-text: system-ui, sans-serif;
+  --font-title: Georgia, serif;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --radius: 8px;
+  --content-width: 560px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1c1917;
+    --surface: #292524;
+    --foreground: #f5efe6;
+    --muted-foreground: #b5aba0;
+    --primary: #f08a4b;
+    --primary-foreground: #1c1917;
+    --border: #8a8079;
+    --destructive: #f97066;
+    --focus-ring: #f08a4b;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-text);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+main {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+h1 {
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 var(--space-2);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
