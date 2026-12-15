@@ -5,18 +5,38 @@
 
 ## 1. El proyecto
 
-- **Producto:** COMPLETAR en Foundation (una línea; el detalle está en `_project/product.md`).
+- **Producto:** Leídos, una app personal para anotar los libros que el dueño termina y ver la lista de lo leído (detalle en `_project/product.md`).
 - **Producción:** COMPLETAR en Foundation (dirección pública, al publicar la walking skeleton).
 - **Idioma:** español de Colombia en todo mensaje al usuario, también después del reporte de un agente escrito en otro idioma. Fechas absolutas (AAAA-MM-DD).
-- **Formatos del producto** (zona horaria, fechas en pantalla, moneda): COMPLETAR en Foundation.
+- **Formatos del producto:** zona horaria America/Bogota. No muestra fechas ni maneja moneda.
 
 ## 2. Nivel
 
-COMPLETAR en Foundation: leer `levels.md` en la carpeta de VEGU (ruta en `.claude/vegu.md`).
+Nivel: Lite (D-001, 2026-12-15)
+- **Agentes:** `coder`, `tester`, `judge`.
+- **Memoria extra:** ninguna.
+- **Definir la slice:** corta (`slice-definition`).
+- **Diseñar pantallas:** no; el usuario ve en la aceptación.
+- **Planear:** lista de tasks (`slice-plan`).
+- **Documento de la slice:** una página: qué hace, criterios, tasks.
+- **Aprobaciones del usuario:** la página de la slice y la aceptación.
+- **Increments por slice:** máximo 3.
+- **Líneas por increment:** ~400 de código de la app.
+- **Construir:** `tester` → `coder` por increment.
+- **Revisiones extra por riesgo:** `delivery-risk`, columna Lite.
+- **Calidad del código:** no.
+- **Mutación:** no.
+- **Revisión visual:** el usuario, en la aceptación, en su dispositivo principal y en el celular.
+- **Autorrevisión de cada agente:** primeros 8 puntos de la lista.
+- **Verificación del Manager:** corre las pruebas y revisa el diff.
+- **Reporte de cada agente:** lo devuelve al Manager; una línea en el documento de la slice.
+- **Metas de PI-6:** pruebas ≤ 2× · proceso ≤ 30 %.
 
 ## 3. El usuario
 
-COMPLETAR en Foundation: 3 líneas sobre cómo hablarle (qué sabe, qué no, cómo prefiere que le expliquen). El perfil completo está en `_project/product.md`.
+- Nivel básico de programación: no conoce la jerga técnica; si un término es inevitable, se explica en una frase.
+- Prefiere explicaciones cortas y directas, en español de Colombia y con tuteo.
+- Decide el qué; lo técnico se le presenta como una recomendación con su contra principal. Perfil completo en `_project/product.md`.
 
 ## 4. Quién hace qué
 
