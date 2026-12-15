@@ -13,4 +13,11 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Lo del stack (dependencias, compilados) se agrega al decidirlo en Foundation
+# Lo del stack (D-003, D-006)
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+web/test-results/
+web/playwright-report/
+.vercel/
