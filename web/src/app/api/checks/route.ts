@@ -1,8 +1,12 @@
 import { isValidNote } from "@/checks/validate-note";
-import { saveCheck } from "@/db/checks";
+import { countChecks, saveCheck } from "@/db/checks";
 import { getDb } from "@/db/client";
 
 export const runtime = "nodejs";
+
+export async function GET() {
+  return Response.json({ count: await countChecks(getDb()) });
+}
 
 export async function POST(request: Request) {
   let body: unknown;
